@@ -3,6 +3,7 @@
   flex-direction: column;
   width: 100%;
 }
+
 .inputContainer {
   display: flex;
   align-items: center;
@@ -38,6 +39,7 @@
     }
   }
 }
+
 .label {
   font: var(--font-s);
   font-weight: 600;
@@ -47,9 +49,11 @@
     color: var(--red-500);
   }
 }
+
 .roundded {
   border-radius: 32px;
 }
+
 .input {
   width: 100%;
   border: none;
